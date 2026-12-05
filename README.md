@@ -359,6 +359,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
+- <img src="https://subproc-radar.pages.dev/favicon.ico" height="14"/> [SubprocRadar](https://github.com/alexpm2007/subproc-radar) - Query 329+ B2B SaaS GDPR Art. 28 subprocessor & AI/cloud stacks or run live domain extraction on demand
 <br />
 
 ## 🤝 <a name="ai-services"></a>AI Services
